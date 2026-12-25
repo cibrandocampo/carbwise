@@ -1,0 +1,12 @@
+# One weekly PR with every GitHub Actions update. Nothing else needs tracking: package.json has no
+# dependencies, and the nginx image has no version to bump (the weekly rebuild refreshes it).
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    assignees: ["cibrandocampo"]
+    groups:
+      weekly:
+        patterns: ["*"]
